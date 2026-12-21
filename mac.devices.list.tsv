@@ -91,6 +91,8 @@ MAC	MANUFACTURER	MODEL	TYPE 	OWNER	DESCRIPTION	SOURCE
 020000003F77	Unlimited Cables	Wireless USB Adapter	Wireless USB PC Adapter	Bringus Studios	Screenshot	https://www.youtube.com/watch?v=jlPTNwm-Ng0&t=352s
 0200000059FE	Unlimited Cables	Wireless USB Adapter	Wireless USB Device Adapter	Bringus Studios	Screenshot	https://www.youtube.com/watch?v=jlPTNwm-Ng0&t=351s
 040E3C187925	hp	t530	Thin Client	eBay	Product Image	https://www.ebay.de/itm/186918365733
+04CF4B02D433	Intel	AX211NGW	WiFi Module	Amazon	Product Image	https://www.amazon.de/dp/B0D17FQBML
+04CF4B02D437	Intel	AX211NGW	Bluetooth Module 	Amazon	Product Image	https://www.amazon.de/dp/B0D17FQBML
 080020A00034	Sun	Ultra 2	Unix Workstation	Ionic1k	Retro Computer	https://www.youtube.com/watch?v=cGsD-PUzzwc&t=8s
 080020FFD689	Sun	Ultra 10	Unix Workstation	NCommander	Retro Computer	https://www.youtube.com/watch?v=51oDEFJNxp0&t=199s
 0C84DC6BA79B	Atheros	AR9462	WIFI Module	Amazon	Product Image	https://www.amazon.de/dp/B07L4S6MQ4
@@ -153,6 +155,8 @@ MAC	MANUFACTURER	MODEL	TYPE 	OWNER	DESCRIPTION	SOURCE
 60BEB40C1401	Intel	i225	2,5Gbit/s NIC	Amazon	Product Image	https://www.amazon.de/dp/B0BYVMNMR9
 60BEB40C1402	Intel	i225	2,5Gbit/s NIC	Amazon	Product Image	https://www.amazon.de/dp/B0BYVMNMR9
 60BEB40C1403	Intel	i225	2,5Gbit/s NIC	Amazon	Product Image	https://www.amazon.de/dp/B0BYVMNMR9
+60DD8ED38510	Intel	AX210NGW	WiFi Module	Amazon	Product Image	https://www.amazon.de/dp/B09WQSNMCT
+60DD8ED38514	Intel	AX210NGW	Bluetooth Module	Amazon	Product Image	https://www.amazon.de/dp/B09WQSNMCT
 649EF3F9CBCB	Cisco	VXC-6215	Thin Client	eBay	Product Image	https://www.ebay.de/itm/205829523067
 64CFD9AD7F21	Iridium	9810 Certus	Satellite Modem	Iridium	Product Image	https://www.iridium.com/products/?fwp_product_type=developer-products
 681DEF36AA15	Firebat	T8 Plus	Mini PC	HardwareDealz	Screenshot	https://www.youtube.com/watch?v=fKDRnWaP6Ww&t=785s
@@ -272,6 +276,8 @@ E454E81BC745	Dell	Wyse 3040	Thin Client	Kleinanzeigen	Product Image	https://www.
 E454E826BD38	Dell	Wyse 3040	Thin Client	Kleinanzeigen	Product Image	https://www.kleinanzeigen.de/s-anzeige/13-stueck-fujitsu-futro-s700-thin-client/2620112023-228-5979
 E460175DFE21	Intel	BE200NGW	WiFi Module	AliExpress	Product Image	https://aliexpress.com/item/1005009614358732.html
 E460175DFE25	Intel	BE200NGW	Bluetooth Module	AliExpress	Product Image	https://aliexpress.com/item/1005009614358732.html
+E46016EV2F4D	Intel	BE200	WiFi Module	Amazon	Product Image	https://www.amazon.de/dp/D0CPPHCQXD
+E46016EV2F51	Intel	BE200	Bluetooth Module	Amazon	Product Image	https://www.amazon.de/dp/D0CPPHCQXD
 E470B8B084C0	Intel	7260HNW	WiFi Module	AliExpress	Product Image	https://aliexpress.com/item/1005009437561674.html
 E470B8B084C4	Intel	7260HNW	Bluetooth Module	AliExpress	Product Image	https://aliexpress.com/item/1005009437561674.html
 ED8640A18334	-	Fake Apple Watch	Smartwatch	Hugh Jeffreys	Screenshot	https://www.youtube.com/watch?v=i5_cXt1gZhQ&t=218s
